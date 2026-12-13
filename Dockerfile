@@ -1,4 +1,4 @@
-FROM git.walbeck.it/mwalbeck/supercronic:0.2.51@sha256:0195bc67b8e78d268a9235acd0661b3c9f8c3952335e6a38368c1c0ea81b5c15 AS supercronic
+FROM git.walbeck.it/mwalbeck/supercronic:0.2.52@sha256:7379036ea2a07ee922b33cef6e0eb5a8e229f2ecbe4b70bd4b51ee47c61a96a9 AS supercronic
 
 FROM mwalbeck/composer:1.10.27-php7.4@sha256:4aafb89e7f718e0124f29d416b9e8839788f85392ab7b2ccfbfc4b313ec0f12b AS composer
 
